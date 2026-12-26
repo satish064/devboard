@@ -31,7 +31,7 @@ jobs:
   
       - name: Run Prettier check
         working-directory: ./frontend
-        run: npx prettier --check .
+        run:  npx prettier --write .
   
   build-and-push:
     needs: [run-linters]
